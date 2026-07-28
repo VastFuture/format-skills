@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+    <rect x="0" y="0" width="1280" height="112" fill="#F5F7FA" />
+    <path fill="#6366F1" d="M63,76 H237 A3,3 0 0 1 240,79 V79 A3,3 0 0 1 237,82 H63 A3,3 0 0 1 60,79 V79 A3,3 0 0 1 63,76 Z" />
+  </g>
+  <g id="header">
+    <text x="60" y="54" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="36" font-weight="700" fill="#1F2937">2.4 必备环境配置</text>
+    <text x="60" y="102" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#6B7280">不用手动搭开发环境，只要确认内置能力并安装两个Skill。</text>
+  </g>
+  <g id="panels" transform="translate(80,160)">
+    <g id="python-panel">
+      <path fill="#F5F7FA" stroke="#E5E7EB" d="M12,0 H523 A12,12 0 0 1 535,12 V378 A12,12 0 0 1 523,390 H12 A12,12 0 0 1 0,378 V12 A12,12 0 0 1 12,0 Z" />
+      <path fill="#10A37F" d="M4,0 H531 A4,4 0 0 1 535,4 V4 A4,4 0 0 1 531,8 H4 A4,4 0 0 1 0,4 V4 A4,4 0 0 1 4,0 Z" />
+      <text x="36" y="58" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="26" font-weight="700" fill="#1F2937">Python环境</text>
+      <text x="36" y="98" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" fill="#6B7280">Codex 内置 Python 环境，无需HR同事手动安装。</text>
+      <path fill="#1F2937" d="M46,140 H489 A10,10 0 0 1 499,150 V226 A10,10 0 0 1 489,236 H46 A10,10 0 0 1 36,226 V150 A10,10 0 0 1 46,140 Z" />
+      <text x="62" y="178" font-family="Consolas, Courier New, monospace" font-size="20" fill="#FFFFFF">&gt; python --version</text>
+      <text x="62" y="212" font-family="Consolas, Courier New, monospace" font-size="20" fill="#10B981">Python 3.x ready</text>
+      <g transform="translate(36,276)">
+        <circle cx="12" cy="12" r="10" fill="#10B981" />
+        <text x="36" y="18" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#1F2937">能执行数据处理脚本</text>
+      </g>
+      <g transform="translate(36,318)">
+        <circle cx="12" cy="12" r="10" fill="#10B981" />
+        <text x="36" y="18" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#1F2937">能读取Excel并生成报表</text>
+      </g>
+    </g>
+    <g id="skill-panel" transform="translate(585,0)">
+      <path fill="#F5F7FA" stroke="#E5E7EB" d="M12,0 H523 A12,12 0 0 1 535,12 V378 A12,12 0 0 1 523,390 H12 A12,12 0 0 1 0,378 V12 A12,12 0 0 1 12,0 Z" />
+      <path fill="#FF6B35" d="M4,0 H531 A4,4 0 0 1 535,4 V4 A4,4 0 0 1 531,8 H4 A4,4 0 0 1 0,4 V4 A4,4 0 0 1 4,0 Z" />
+      <text x="36" y="58" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="26" font-weight="700" fill="#1F2937">必备 Skill</text>
+      <text x="36" y="98" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" fill="#6B7280">打开左侧 Plugins，搜索并安装：</text>
+      <g id="skill-spreadsheet" transform="translate(36,140)">
+        <path fill="#FFFFFF" stroke="#E5E7EB" d="M10,0 H453 A10,10 0 0 1 463,10 V76 A10,10 0 0 1 453,86 H10 A10,10 0 0 1 0,76 V10 A10,10 0 0 1 10,0 Z" />
+        
+  <g transform="translate(26.0, 24.0) scale(2.375)" fill="#10A37F">
+    <path d="M14 0H2V4H14V0Z" />
+    <path d="M2 6H7V10H2V6Z" />
+    <path d="M2 12H7V16H2V12Z" />
+    <path d="M9 12H14V16H9V12Z" />
+    <path d="M14 6H9V10H14V6Z" />
+  </g>
+        <text x="84" y="35" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2937">spreadsheet / xlsx-for-ai</text>
+        <text x="84" y="64" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">用于Excel读取、合并、统计、导出</text>
+      </g>
+      <g id="skill-browser" transform="translate(36,248)">
+        <path fill="#FFFFFF" stroke="#E5E7EB" d="M10,0 H453 A10,10 0 0 1 463,10 V76 A10,10 0 0 1 453,86 H10 A10,10 0 0 1 0,76 V10 A10,10 0 0 1 10,0 Z" />
+        
+  <g transform="translate(26.0, 24.0) scale(2.375)" fill="#6366F1">
+    <path d="M1.51967 3.30803C0.748393 4.37143 0.232465 5.63209 0.0618896 7L15.9381 7C15.7675 5.63208 15.2516 4.37142 14.4803 3.30801C14.4387 3.3313 14.3965 3.3546 14.3538 3.3779C12.8684 4.1881 10.7045 5 7.99997 5C5.29547 5 3.13149 4.1881 1.64611 3.3779C1.60342 3.35461 1.56127 3.33131 1.51967 3.30803Z" />
+    <path d="M13.0562 1.80011C11.8114 2.42548 10.0975 3 7.99997 3C5.90247 3 4.18861 2.42549 2.94376 1.80013C4.32185 0.674887 6.08211 0 8 0C9.91787 0 11.6781 0.674881 13.0562 1.80011Z" />
+    <path d="M0.0618896 9C0.232466 10.3679 0.748398 11.6286 1.51968 12.692C1.56128 12.6687 1.60344 12.6454 1.64614 12.6221C3.13152 11.8119 5.2955 11 8 11C10.7045 11 12.8685 11.8119 14.3538 12.6221C14.3966 12.6454 14.4387 12.6687 14.4803 12.692C15.2516 11.6286 15.7675 10.3679 15.9381 9L0.0618896 9Z" />
+    <path d="M8 16C6.08212 16 4.32186 15.3251 2.94377 14.1999C4.18862 13.5745 5.90249 13 8 13C10.0975 13 11.8114 13.5745 13.0562 14.1999C11.6781 15.3251 9.91788 16 8 16Z" />
+  </g>
+        <text x="84" y="35" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2937">browser</text>
+        <text x="84" y="64" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">用于网页登录、点击、查询和数据提取</text>
+      </g>
+    </g>
+  </g>
+  <g id="footer">
+    <text x="1220" y="700" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#9CA3AF">12 / 18</text>
+  </g>
+</svg>

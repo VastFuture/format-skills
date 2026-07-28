@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="imageFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.48"/>
+    </linearGradient>
+  </defs>
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+    <image href="../images/browser_automation.png" x="600" y="120" width="620" height="388" preserveAspectRatio="xMidYMid slice"/>
+    <rect x="0" y="0" width="1280" height="720" fill="url(#imageFade)"/>
+    <rect x="0" y="0" width="1280" height="112" fill="#F5F7FA" fill-opacity="0.94"/>
+    <rect x="60" y="76" width="180" height="6" rx="3" fill="#10A37F"/>
+  </g>
+  <g id="header">
+    <text x="60" y="54" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="36" font-weight="700" fill="#1F2937">1.4 核心能力一览</text>
+    <text x="60" y="102" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#6B7280">四类能力组合起来，就能把考勤月报从“手工活”变成“自动流程”。</text>
+  </g>
+  <g id="capability-grid" transform="translate(60,160)">
+    <g id="card-excel">
+      <rect x="0" y="0" width="545" height="170" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+      <use data-icon="chunk-filled/table" x="30" y="34" width="46" height="46" fill="#10A37F"/>
+      <text x="100" y="54" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="24" font-weight="700" fill="#1F2937">批量Excel处理</text>
+      <text x="100" y="92" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#6B7280">合并文件、对齐列名、自动计算</text>
+      <text x="100" y="124" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#6B7280">生成透视表和多Sheet汇总表</text>
+    </g>
+    <g id="card-browser" transform="translate(575,0)">
+      <rect x="0" y="0" width="545" height="170" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+      <use data-icon="chunk-filled/globe" x="30" y="34" width="46" height="46" fill="#6366F1"/>
+      <text x="100" y="54" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="24" font-weight="700" fill="#1F2937">浏览器自动化</text>
+      <text x="100" y="92" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#6B7280">自动登录、模拟点击、查询数据</text>
+      <text x="100" y="124" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#6B7280">把网页数据提取为结构化表格</text>
+    </g>
+    <g id="card-analysis" transform="translate(0,204)">
+      <rect x="0" y="0" width="545" height="170" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+      <use data-icon="chunk-filled/chart-bar" x="30" y="34" width="46" height="46" fill="#FF6B35"/>
+      <text x="100" y="54" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="24" font-weight="700" fill="#1F2937">数据分析与可视化</text>
+      <text x="100" y="92" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#6B7280">统计迟到、早退、加班等指标</text>
+      <text x="100" y="124" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#6B7280">输出图表、HTML报告和异常提醒</text>
+    </g>
+    <g id="card-schedule" transform="translate(575,204)">
+      <rect x="0" y="0" width="545" height="170" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+      <use data-icon="chunk-filled/clock" x="30" y="34" width="46" height="46" fill="#10B981"/>
+      <text x="100" y="54" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="24" font-weight="700" fill="#1F2937">定时任务</text>
+      <text x="100" y="92" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#6B7280">设定每月执行时间，后台触发</text>
+      <text x="100" y="124" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#6B7280">完成后保留结果、截图和日志</text>
+    </g>
+  </g>
+  <g id="footer">
+    <text x="1220" y="700" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#9CA3AF">07 / 18</text>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+No,Filename,Width,Height,AspectRatio,PixelAspectRatio,RatioSource,UsageCount,DisplayRatioVariants,AssetKind,SvgRenderable,PptxNativeSupported,SizeKB,Category,ImageArea_SxS,TextArea_SxS
+1,ai_advantage.png,1448,1086,1.33,1.33,pixel,1,,bitmap,True,True,1929.9,Standard landscape,800x600,340x600
+2,browser_automation.png,1586,992,1.60,1.60,pixel,1,,bitmap,True,True,944.6,Wide landscape,812x508,328x600
+3,case_progression.png,1698,926,1.83,1.83,pixel,1,,bitmap,True,True,1311.2,Wide landscape,812x443,328x600
+4,codex_interface.png,1536,1024,1.50,1.50,pixel,1,,bitmap,True,True,1542.0,Standard landscape,812x541,328x600
+5,cover_hero.png,1920,1080,1.78,1.78,pixel,1,,bitmap,True,True,1391.5,Wide landscape,812x457,328x600
+6,installation_steps.png,2079,756,2.75,2.75,pixel,1,,bitmap,True,True,1243.0,Ultra-wide,1160x422,1160x158
+7,pain_points.png,1448,1086,1.33,1.33,pixel,1,,bitmap,True,True,2320.0,Standard landscape,800x600,340x600
+8,part1_opener.png,1672,941,1.78,1.78,pixel,1,,bitmap,True,True,1934.1,Wide landscape,812x457,328x600
+9,part2_opener.png,1672,941,1.78,1.78,pixel,1,,bitmap,True,True,2171.4,Wide landscape,812x457,328x600
+10,part3_opener.png,1672,941,1.78,1.78,pixel,1,,bitmap,True,True,2014.4,Wide landscape,812x457,328x600
+11,part4_opener.png,1672,941,1.78,1.78,pixel,1,,bitmap,True,True,2042.0,Wide landscape,812x457,328x600

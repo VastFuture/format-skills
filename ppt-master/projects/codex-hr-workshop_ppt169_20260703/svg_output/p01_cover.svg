@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="scrimTop" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10A37F"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+  <g id="bg">
+    <image href="../images/cover_hero.png" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+    <rect x="0" y="0" width="1280" height="380" fill="url(#scrimTop)"/>
+  </g>
+  <g id="title" transform="translate(60, 200)">
+    <rect x="0" y="0" width="6" height="120" fill="url(#accentGrad)" rx="3"/>
+    <text x="32" y="48" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="24" font-weight="600" fill="#34D399" letter-spacing="3">CODEX APP · 实战教程</text>
+    <text x="32" y="108" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="60" font-weight="700" fill="#FFFFFF">考勤自动化实战</text>
+    <text x="32" y="158" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="36" font-weight="500" fill="#E5E7EB">HR 部门从零到上手 · 全流程指南</text>
+  </g>
+  <g id="meta" transform="translate(60, 600)">
+    <rect x="0" y="0" width="220" height="48" rx="24" fill="#10A37F"/>
+    <text x="110" y="31" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="600" fill="#FFFFFF">面向 HR 小白 · 无需编程</text>
+  </g>
+  <g id="footer" transform="translate(0, 680)">
+    <text x="60" y="20" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#9CA3AF">2026 · 内部培训</text>
+    <text x="1220" y="20" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#9CA3AF">01 / 18</text>
+  </g>
+</svg>

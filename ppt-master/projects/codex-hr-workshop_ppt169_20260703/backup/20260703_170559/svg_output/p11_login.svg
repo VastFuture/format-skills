@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+    <rect x="0" y="0" width="1280" height="112" fill="#F5F7FA"/>
+    <rect x="60" y="76" width="180" height="6" rx="3" fill="#6366F1"/>
+  </g>
+  <g id="header">
+    <text x="60" y="54" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="36" font-weight="700" fill="#1F2937">2.3 账号注册与登录</text>
+    <text x="60" y="102" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#6B7280">有 ChatGPT 账号可以直接登录；没有账号先完成注册。</text>
+  </g>
+  <g id="flow" transform="translate(110,180)">
+    <line x1="245" y1="150" x2="405" y2="150" stroke="#E5E7EB" stroke-width="4"/>
+    <line x1="655" y1="150" x2="815" y2="150" stroke="#E5E7EB" stroke-width="4"/>
+    <g id="login-step-1">
+      <rect x="0" y="0" width="250" height="300" rx="12" fill="#F5F7FA" stroke="#E5E7EB"/>
+      <circle cx="125" cy="70" r="34" fill="#10A37F"/>
+      <text x="125" y="82" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="34" font-weight="700" fill="#FFFFFF">1</text>
+      <text x="125" y="145" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="24" font-weight="700" fill="#1F2937">准备账号</text>
+      <text x="125" y="190" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" fill="#6B7280">已有 ChatGPT 账号</text>
+      <text x="125" y="218" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" fill="#6B7280">可以直接使用</text>
+      <text x="125" y="258" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#6366F1">chat.openai.com</text>
+    </g>
+    <g id="login-step-2" transform="translate(405,0)">
+      <rect x="0" y="0" width="250" height="300" rx="12" fill="#F5F7FA" stroke="#E5E7EB"/>
+      <circle cx="125" cy="70" r="34" fill="#6366F1"/>
+      <text x="125" y="82" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="34" font-weight="700" fill="#FFFFFF">2</text>
+      <text x="125" y="145" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="24" font-weight="700" fill="#1F2937">打开 Codex</text>
+      <text x="125" y="190" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" fill="#6B7280">点击</text>
+      <rect x="45" y="210" width="160" height="38" rx="19" fill="#10A37F"/>
+      <text x="125" y="235" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Sign in with OpenAI</text>
+    </g>
+    <g id="login-step-3" transform="translate(810,0)">
+      <rect x="0" y="0" width="250" height="300" rx="12" fill="#F5F7FA" stroke="#E5E7EB"/>
+      <circle cx="125" cy="70" r="34" fill="#FF6B35"/>
+      <text x="125" y="82" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="34" font-weight="700" fill="#FFFFFF">3</text>
+      <text x="125" y="145" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="24" font-weight="700" fill="#1F2937">浏览器授权</text>
+      <text x="125" y="190" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" fill="#6B7280">在网页中确认登录</text>
+      <text x="125" y="218" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" fill="#6B7280">回到 Codex 即可使用</text>
+      <text x="125" y="260" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="700" fill="#10B981">登录成功</text>
+    </g>
+  </g>
+  <g id="tip">
+    <rect x="260" y="570" width="760" height="54" rx="27" fill="#10A37F" fill-opacity="0.10" stroke="#10A37F"/>
+    <text x="640" y="604" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="700" fill="#10A37F">登录卡住时，先确认网络可访问并重新打开授权页</text>
+  </g>
+  <g id="footer">
+    <text x="1220" y="700" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#9CA3AF">11 / 18</text>
+  </g>
+</svg>

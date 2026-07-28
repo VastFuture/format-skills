@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="overlay" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0.88"/>
+      <stop offset="62%" stop-color="#0F172A" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g id="background">
+    <image href="../images/part3_opener.png" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+    <rect x="0" y="0" width="1280" height="720" fill="url(#overlay)"/>
+  </g>
+  <g id="badge" transform="translate(60,210)">
+    <rect x="0" y="0" width="120" height="36" rx="18" fill="#FF6B35"/>
+    <text x="60" y="24" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" letter-spacing="3">PART 03</text>
+  </g>
+  <g id="title" transform="translate(60,280)">
+    <text x="0" y="60" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="64" font-weight="700" fill="#FFFFFF">实战案例</text>
+    <text x="0" y="120" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="28" fill="#E5E7EB">从基础版到进阶封装，完整跑通考勤自动化</text>
+  </g>
+  <g id="keypoints" transform="translate(60,468)">
+    <g>
+      <circle cx="8" cy="8" r="6" fill="#FF6B35"/>
+      <text x="28" y="14" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" fill="#E5E7EB">用3个站点考勤Excel模拟真实业务</text>
+    </g>
+    <g transform="translate(0,40)">
+      <circle cx="8" cy="8" r="6" fill="#FF6B35"/>
+      <text x="28" y="14" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" fill="#E5E7EB">7步完成登录、查询、统计和报告生成</text>
+    </g>
+    <g transform="translate(0,80)">
+      <circle cx="8" cy="8" r="6" fill="#FF6B35"/>
+      <text x="28" y="14" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" fill="#E5E7EB">继续扩展为定时任务、脚本和Skill</text>
+    </g>
+  </g>
+  <g id="footer">
+    <text x="1220" y="700" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#9CA3AF">14 / 18</text>
+  </g>
+</svg>

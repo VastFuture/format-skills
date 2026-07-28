@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+    <rect x="0" y="0" width="1280" height="112" fill="#F5F7FA" />
+    <path fill="#FF6B35" d="M63,76 H237 A3,3 0 0 1 240,79 V79 A3,3 0 0 1 237,82 H63 A3,3 0 0 1 60,79 V79 A3,3 0 0 1 63,76 Z" />
+  </g>
+  <g id="header">
+    <text x="60" y="54" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="36" font-weight="700" fill="#1F2937">3.2 Step 1-7：操作步骤</text>
+    <text x="60" y="102" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#6B7280">每一步都可以配一段提示词，先让AI陪你跑通完整流程。</text>
+  </g>
+  <g id="steps-grid" transform="translate(70,155)">
+    <g id="step1">
+      <path fill="#F5F7FA" stroke="#E5E7EB" d="M12,0 H248 A12,12 0 0 1 260,12 V118 A12,12 0 0 1 248,130 H12 A12,12 0 0 1 0,118 V12 A12,12 0 0 1 12,0 Z" />
+      <circle cx="34" cy="34" r="20" fill="#10A37F" />
+      <text x="34" y="42" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">1</text>
+      <text x="68" y="38" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#1F2937">打开系统</text>
+      <text x="28" y="82" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">使用 browser skill</text>
+      <text x="28" y="106" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">访问考勤系统网址</text>
+    </g>
+    <g id="step2" transform="translate(292,0)">
+      <path fill="#F5F7FA" stroke="#E5E7EB" d="M12,0 H248 A12,12 0 0 1 260,12 V118 A12,12 0 0 1 248,130 H12 A12,12 0 0 1 0,118 V12 A12,12 0 0 1 12,0 Z" />
+      <circle cx="34" cy="34" r="20" fill="#6366F1" />
+      <text x="34" y="42" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">2</text>
+      <text x="68" y="38" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#1F2937">登录</text>
+      <text x="28" y="82" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">输入用户名密码</text>
+      <text x="28" y="106" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">点击登录按钮</text>
+    </g>
+    <g id="step3" transform="translate(584,0)">
+      <path fill="#F5F7FA" stroke="#E5E7EB" d="M12,0 H248 A12,12 0 0 1 260,12 V118 A12,12 0 0 1 248,130 H12 A12,12 0 0 1 0,118 V12 A12,12 0 0 1 12,0 Z" />
+      <circle cx="34" cy="34" r="20" fill="#FF6B35" />
+      <text x="34" y="42" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">3</text>
+      <text x="68" y="38" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#1F2937">导航菜单</text>
+      <text x="28" y="82" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">进入考勤查询页</text>
+      <text x="28" y="106" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">等待页面加载</text>
+    </g>
+    <g id="step4" transform="translate(876,0)">
+      <path fill="#F5F7FA" stroke="#E5E7EB" d="M12,0 H248 A12,12 0 0 1 260,12 V118 A12,12 0 0 1 248,130 H12 A12,12 0 0 1 0,118 V12 A12,12 0 0 1 12,0 Z" />
+      <circle cx="34" cy="34" r="20" fill="#10B981" />
+      <text x="34" y="42" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">4</text>
+      <text x="68" y="38" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#1F2937">设置日期</text>
+      <text x="28" y="82" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">输入上月起止日期</text>
+      <text x="28" y="106" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">点击查询</text>
+    </g>
+    <g id="step5" transform="translate(146,175)">
+      <path fill="#F5F7FA" stroke="#E5E7EB" d="M12,0 H248 A12,12 0 0 1 260,12 V138 A12,12 0 0 1 248,150 H12 A12,12 0 0 1 0,138 V12 A12,12 0 0 1 12,0 Z" />
+      <circle cx="34" cy="34" r="20" fill="#10A37F" />
+      <text x="34" y="42" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">5</text>
+      <text x="68" y="38" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#1F2937">提取统计</text>
+      <text x="28" y="82" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">姓名、日期、打卡时间</text>
+      <text x="28" y="106" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">出勤、迟到、早退</text>
+      <text x="28" y="130" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">加班等指标</text>
+    </g>
+    <g id="step6" transform="translate(438,175)">
+      <path fill="#F5F7FA" stroke="#E5E7EB" d="M12,0 H248 A12,12 0 0 1 260,12 V138 A12,12 0 0 1 248,150 H12 A12,12 0 0 1 0,138 V12 A12,12 0 0 1 12,0 Z" />
+      <circle cx="34" cy="34" r="20" fill="#6366F1" />
+      <text x="34" y="42" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">6</text>
+      <text x="68" y="38" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#1F2937">生成Excel</text>
+      <text x="28" y="82" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">原始数据、个人统计</text>
+      <text x="28" y="106" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">问题汇总、图表</text>
+      <text x="28" y="130" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">全部写入汇总表</text>
+    </g>
+    <g id="step7" transform="translate(730,175)">
+      <path fill="#10A37F" fill-opacity="0.10" stroke="#10A37F" d="M12,0 H248 A12,12 0 0 1 260,12 V138 A12,12 0 0 1 248,150 H12 A12,12 0 0 1 0,138 V12 A12,12 0 0 1 12,0 Z" />
+      <circle cx="34" cy="34" r="20" fill="#FF6B35" />
+      <text x="34" y="42" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">7</text>
+      <text x="68" y="38" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#1F2937">生成HTML报告</text>
+      <text x="28" y="82" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">概览卡片、排行榜</text>
+      <text x="28" y="106" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">分布图、问题提醒</text>
+      <text x="28" y="130" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#10A37F" font-weight="700">可直接分享给业务方</text>
+    </g>
+  </g>
+  <g id="footer">
+    <text x="1220" y="700" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#9CA3AF">16 / 18</text>
+  </g>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <clipPath id="imgClip"><rect x="60" y="150" width="430" height="430" rx="12"/></clipPath>
+  </defs>
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+    <rect x="0" y="0" width="1280" height="112" fill="#F5F7FA"/>
+    <rect x="60" y="76" width="180" height="6" rx="3" fill="#10A37F"/>
+  </g>
+  <g id="header">
+    <text x="60" y="54" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="36" font-weight="700" fill="#1F2937">1.1 HR考勤统计的日常困境</text>
+    <text x="60" y="102" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#6B7280">真实痛点不是Excel难，而是数据分散、格式不一、每月重复。</text>
+  </g>
+  <g id="hero-image">
+    <image href="../images/pain_points.png" x="60" y="150" width="430" height="430" preserveAspectRatio="xMidYMid slice" clip-path="url(#imgClip)"/>
+    <rect x="60" y="150" width="430" height="430" rx="12" fill="none" stroke="#E5E7EB"/>
+    <rect x="84" y="506" width="240" height="46" rx="23" fill="#FFFFFF" fill-opacity="0.92"/>
+    <text x="110" y="535" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="700" fill="#EF4444">每月 3-5 小时</text>
+  </g>
+  <g id="pain-matrix" transform="translate(535,150)">
+    <rect x="0" y="0" width="685" height="430" rx="12" fill="#F5F7FA" stroke="#E5E7EB"/>
+    <g id="pain-row-1">
+      <rect x="24" y="28" width="637" height="72" rx="10" fill="#FFFFFF"/>
+      <circle cx="60" cy="64" r="16" fill="#EF4444" fill-opacity="0.12"/>
+      <text x="60" y="71" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#EF4444">1</text>
+      <text x="92" y="58" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#1F2937">多站点文件合并</text>
+      <text x="92" y="84" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">10+ 个Excel来回复制粘贴，版本容易混乱</text>
+    </g>
+    <g id="pain-row-2">
+      <rect x="24" y="120" width="637" height="72" rx="10" fill="#FFFFFF"/>
+      <circle cx="60" cy="156" r="16" fill="#FF6B35" fill-opacity="0.14"/>
+      <text x="60" y="163" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#FF6B35">2</text>
+      <text x="92" y="150" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#1F2937">列名不统一</text>
+      <text x="92" y="176" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">“姓名 / 员工名”“打卡时间 / 实际打卡”需要人工对齐</text>
+    </g>
+    <g id="pain-row-3">
+      <rect x="24" y="212" width="637" height="72" rx="10" fill="#FFFFFF"/>
+      <circle cx="60" cy="248" r="16" fill="#6366F1" fill-opacity="0.14"/>
+      <text x="60" y="255" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#6366F1">3</text>
+      <text x="92" y="242" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#1F2937">逐项计算指标</text>
+      <text x="92" y="268" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">迟到、早退、加班都要重新筛选和公式校验</text>
+    </g>
+    <g id="pain-row-4">
+      <rect x="24" y="304" width="637" height="88" rx="10" fill="#FFFFFF"/>
+      <rect x="44" y="328" width="6" height="42" rx="3" fill="#10A37F"/>
+      <text x="68" y="340" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#1F2937">问题本质</text>
+      <text x="68" y="370" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#6B7280">数据分散 + 重复劳动 + 规则无法复用</text>
+    </g>
+  </g>
+  <g id="footer">
+    <text x="1220" y="700" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#9CA3AF">04 / 18</text>
+  </g>
+</svg>

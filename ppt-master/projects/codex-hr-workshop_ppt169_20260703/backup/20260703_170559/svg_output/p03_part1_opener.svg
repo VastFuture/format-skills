@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="overlay" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0.85"/>
+      <stop offset="60%" stop-color="#0F172A" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g id="bg">
+    <image href="../images/part1_opener.png" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+    <rect x="0" y="0" width="1280" height="720" fill="url(#overlay)"/>
+  </g>
+  <g id="badge" transform="translate(60, 220)">
+    <rect x="0" y="0" width="120" height="36" rx="18" fill="#10A37F"/>
+    <text x="60" y="24" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" letter-spacing="3">PART 01</text>
+  </g>
+  <g id="title" transform="translate(60, 290)">
+    <text x="0" y="60" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="64" font-weight="700" fill="#FFFFFF">认知铺垫</text>
+    <text x="0" y="120" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="28" fill="#E5E7EB">理解痛点 · 看见 AI 的价值 · 认识 Codex</text>
+  </g>
+  <g id="keypoints" transform="translate(60, 470)">
+    <g>
+      <circle cx="8" cy="8" r="6" fill="#10A37F"/>
+      <text x="28" y="14" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" fill="#E5E7EB">从 HR 考勤统计的真实痛点出发</text>
+    </g>
+    <g transform="translate(0,40)">
+      <circle cx="8" cy="8" r="6" fill="#10A37F"/>
+      <text x="28" y="14" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" fill="#E5E7EB">看清传统方式与 AI 自动化的差距</text>
+    </g>
+    <g transform="translate(0,80)">
+      <circle cx="8" cy="8" r="6" fill="#10A37F"/>
+      <text x="28" y="14" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" fill="#E5E7EB">建立对 Codex App 能力的初步认知</text>
+    </g>
+  </g>
+  <g id="footer" transform="translate(0, 680)">
+    <text x="1220" y="20" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#9CA3AF">03 / 18</text>
+  </g>
+</svg>

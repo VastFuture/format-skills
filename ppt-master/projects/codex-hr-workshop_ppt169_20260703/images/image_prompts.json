@@ -1,0 +1,83 @@
+{
+  "rendering": "vector-illustration",
+  "palette": "warm-earth",
+  "items": [
+    {
+      "filename": "cover_hero.png",
+      "prompt": "Warm abstract office scene suggesting automation and digital workflow; soft gradient from warm orange to calm teal; central calm area reserved for title overlay; hint of floating document icons at edges",
+      "aspect_ratio": "16:9",
+      "page_role": "hero_page",
+      "text_policy": "none"
+    },
+    {
+      "filename": "part1_opener.png",
+      "prompt": "Abstract visual representing awareness building - lightbulb glowing warmly, surrounded by soft geometric connections; calm central area for chapter title",
+      "aspect_ratio": "16:9",
+      "page_role": "hero_page",
+      "text_policy": "none"
+    },
+    {
+      "filename": "part2_opener.png",
+      "prompt": "Abstract visual representing setup and preparation - toolbox or gear arrangement with warm mechanical feel; central area calm for text",
+      "aspect_ratio": "16:9",
+      "page_role": "hero_page",
+      "text_policy": "none"
+    },
+    {
+      "filename": "part3_opener.png",
+      "prompt": "Abstract visual representing hands-on practice - flowing data stream transforming into organized output; energetic but not overwhelming; text overlay zone clear",
+      "aspect_ratio": "16:9",
+      "page_role": "hero_page",
+      "text_policy": "none"
+    },
+    {
+      "filename": "part4_opener.png",
+      "prompt": "Abstract visual representing learning journey - winding path leading upward with milestone markers; warm encouraging tone; title area uncluttered",
+      "aspect_ratio": "16:9",
+      "page_role": "hero_page",
+      "text_policy": "none"
+    },
+    {
+      "filename": "pain_points.png",
+      "prompt": "HR professional at desk surrounded by stacked paper documents and multiple Excel spreadsheets on screen; visual metaphor for overwhelm and repetitive work",
+      "aspect_ratio": "4:3",
+      "page_role": "local",
+      "text_policy": "none"
+    },
+    {
+      "filename": "ai_advantage.png",
+      "prompt": "Streamlined digital workflow visualization - files flowing smoothly through automated pipeline, emerging as organized reports; conveying efficiency and precision",
+      "aspect_ratio": "4:3",
+      "page_role": "local",
+      "text_policy": "none"
+    },
+    {
+      "filename": "codex_interface.png",
+      "prompt": "Three-panel layout showing Codex desktop interface highlights: left panel labeled 'Projects', center panel labeled 'Chat', right panel labeled 'Preview'; clean interface design with labels embedded inside each panel",
+      "aspect_ratio": "3:2",
+      "page_role": "local",
+      "text_policy": "embedded"
+    },
+    {
+      "filename": "browser_automation.png",
+      "prompt": "Schematic showing browser window with login form fields, cursor clicking buttons, data flowing out to Excel document; technical diagram style with arrows and labels 'Login' 'Extract' 'Export' embedded in the visual",
+      "aspect_ratio": "8:5",
+      "page_role": "local",
+      "text_policy": "embedded"
+    },
+    {
+      "filename": "installation_steps.png",
+      "prompt": "Four-stage installation flow from left to right: download cloud icon, install gear icon, login key icon, verify checkmark icon; stage labels 'Download' 'Install' 'Login' 'Verify' embedded below each icon",
+      "aspect_ratio": "11:4",
+      "page_role": "local",
+      "text_policy": "embedded"
+    },
+    {
+      "filename": "case_progression.png",
+      "prompt": "Four connected stages showing progression: first stage 'Basic' with hand icon, second stage 'Scheduled' with clock icon, third stage 'Script' with code icon, fourth stage 'Skill' with puzzle piece icon; arrows showing advancement between stages; stage titles embedded in visual",
+      "aspect_ratio": "11:6",
+      "page_role": "local",
+      "text_policy": "embedded"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="overlay" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0.90"/>
+      <stop offset="58%" stop-color="#0F172A" stop-opacity="0.66"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.20"/>
+    </linearGradient>
+  </defs>
+  <g id="background">
+    <image href="../images/part4_opener.png" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+    <rect x="0" y="0" width="1280" height="720" fill="url(#overlay)"/>
+  </g>
+  <g id="title" transform="translate(60,70)">
+    <rect x="0" y="0" width="120" height="36" rx="18" fill="#10B981"/>
+    <text x="60" y="24" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" letter-spacing="3">PART 04</text>
+    <text x="0" y="112" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="60" font-weight="700" fill="#FFFFFF">学习路径</text>
+    <text x="0" y="164" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="26" fill="#E5E7EB">从重复劳动中解放，让AI成为你的自动化助手</text>
+  </g>
+  <g id="summary" transform="translate(60,292)">
+    <rect x="0" y="0" width="525" height="230" rx="12" fill="#FFFFFF" fill-opacity="0.94"/>
+    <text x="30" y="44" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="24" font-weight="700" fill="#1F2937">你已经掌握</text>
+    <text x="30" y="86" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#6B7280">✓ Codex核心价值</text>
+    <text x="30" y="120" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#6B7280">✓ 环境安装与配置</text>
+    <text x="30" y="154" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#6B7280">✓ 考勤自动化完整流程</text>
+    <text x="30" y="188" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#6B7280">✓ 定时任务、脚本封装与举一反三</text>
+  </g>
+  <g id="next-actions" transform="translate(625,292)">
+    <rect x="0" y="0" width="525" height="230" rx="12" fill="#FFFFFF" fill-opacity="0.94"/>
+    <text x="30" y="44" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="24" font-weight="700" fill="#1F2937">下一步行动</text>
+    <text x="30" y="88" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="19" font-weight="700" fill="#10A37F">1. 动手实践本教程案例</text>
+    <text x="30" y="124" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="19" font-weight="700" fill="#FF6B35">2. 应用到实际工作场景</text>
+    <text x="30" y="160" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="19" font-weight="700" fill="#6366F1">3. 加入社区，持续学习</text>
+    <text x="30" y="202" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">遇到问题：查文档、看日志、带着截图提问</text>
+  </g>
+  <g id="thanks" transform="translate(60,574)">
+    <text x="0" y="0" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="34" font-weight="700" fill="#FFFFFF">谢谢大家的参与！</text>
+    <text x="0" y="42" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" fill="#E5E7EB">现在请开启你的 AI 自动化之旅。</text>
+  </g>
+  <g id="footer">
+    <text x="1220" y="700" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#9CA3AF">18 / 18</text>
+  </g>
+</svg>

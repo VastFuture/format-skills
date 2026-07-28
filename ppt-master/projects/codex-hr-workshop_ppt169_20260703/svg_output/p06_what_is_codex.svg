@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <clipPath id="screenClip"><rect x="350" y="150" width="580" height="386" rx="12"/></clipPath>
+  </defs>
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+    <rect x="0" y="0" width="1280" height="112" fill="#F5F7FA"/>
+    <rect x="60" y="76" width="180" height="6" rx="3" fill="#6366F1"/>
+  </g>
+  <g id="header">
+    <text x="60" y="54" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="36" font-weight="700" fill="#1F2937">1.3 Codex App 是什么</text>
+    <text x="60" y="102" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#6B7280">OpenAI官方桌面版AI助手：能读写本地文件、操作浏览器、执行代码、自动运行任务。</text>
+  </g>
+  <g id="center-image">
+    <image href="../images/codex_interface.png" x="350" y="150" width="580" height="386" preserveAspectRatio="xMidYMid slice" clip-path="url(#screenClip)"/>
+    <rect x="350" y="150" width="580" height="386" rx="12" fill="none" stroke="#E5E7EB"/>
+  </g>
+  <g id="callout-files">
+    <rect x="60" y="170" width="250" height="132" rx="12" fill="#F5F7FA" stroke="#E5E7EB"/>
+    <rect x="84" y="194" width="40" height="40" rx="10" fill="#10A37F" fill-opacity="0.14"/>
+    <text x="104" y="222" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="700" fill="#10A37F">F</text>
+    <text x="140" y="212" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#1F2937">文件处理</text>
+    <text x="84" y="260" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">Excel / Word / PDF</text>
+    <text x="84" y="284" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">直接读写本地文件夹</text>
+  </g>
+  <g id="callout-browser">
+    <rect x="970" y="170" width="250" height="132" rx="12" fill="#F5F7FA" stroke="#E5E7EB"/>
+    <use data-icon="chunk-filled/globe" x="994" y="195" width="38" height="38" fill="#6366F1"/>
+    <text x="1048" y="212" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#1F2937">浏览器操作</text>
+    <text x="994" y="260" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">自动登录、点击</text>
+    <text x="994" y="284" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">提取网页数据</text>
+  </g>
+  <g id="callout-code">
+    <rect x="60" y="410" width="250" height="132" rx="12" fill="#F5F7FA" stroke="#E5E7EB"/>
+    <rect x="84" y="434" width="40" height="40" rx="10" fill="#FF6B35" fill-opacity="0.14"/>
+    <text x="104" y="462" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="22" font-weight="700" fill="#FF6B35">{ }</text>
+    <text x="140" y="452" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#1F2937">执行代码</text>
+    <text x="84" y="500" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">Python / JS</text>
+    <text x="84" y="524" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">数据分析和报表生成</text>
+  </g>
+  <g id="callout-schedule">
+    <rect x="970" y="410" width="250" height="132" rx="12" fill="#F5F7FA" stroke="#E5E7EB"/>
+    <use data-icon="chunk-filled/calendar" x="994" y="435" width="38" height="38" fill="#10B981"/>
+    <text x="1048" y="452" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#1F2937">定时任务</text>
+    <text x="994" y="500" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">设定执行时间</text>
+    <text x="994" y="524" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">自动触发月报流程</text>
+  </g>
+  <g id="takeaway">
+    <rect x="350" y="570" width="580" height="50" rx="25" fill="#10A37F"/>
+    <text x="640" y="603" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">从“聊天助手”升级为“本地办公自动化助手”</text>
+  </g>
+  <g id="footer">
+    <text x="1220" y="700" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#9CA3AF">06 / 18</text>
+  </g>
+</svg>

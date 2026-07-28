@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+    <rect x="0" y="0" width="1280" height="112" fill="#F5F7FA"/>
+    <rect x="60" y="76" width="180" height="6" rx="3" fill="#6366F1"/>
+  </g>
+  <g id="header">
+    <text x="60" y="54" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="36" font-weight="700" fill="#1F2937">2.4 必备环境配置</text>
+    <text x="60" y="102" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#6B7280">不用手动搭开发环境，只要确认内置能力并安装两个Skill。</text>
+  </g>
+  <g id="panels" transform="translate(80,160)">
+    <g id="python-panel">
+      <rect x="0" y="0" width="535" height="390" rx="12" fill="#F5F7FA" stroke="#E5E7EB"/>
+      <rect x="0" y="0" width="535" height="8" rx="4" fill="#10A37F"/>
+      <text x="36" y="58" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="26" font-weight="700" fill="#1F2937">Python环境</text>
+      <text x="36" y="98" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" fill="#6B7280">Codex 内置 Python 环境，无需HR同事手动安装。</text>
+      <rect x="36" y="140" width="463" height="96" rx="10" fill="#1F2937"/>
+      <text x="62" y="178" font-family="Consolas, Courier New, monospace" font-size="20" fill="#FFFFFF">&gt; python --version</text>
+      <text x="62" y="212" font-family="Consolas, Courier New, monospace" font-size="20" fill="#10B981">Python 3.x ready</text>
+      <g transform="translate(36,276)">
+        <circle cx="12" cy="12" r="10" fill="#10B981"/>
+        <text x="36" y="18" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#1F2937">能执行数据处理脚本</text>
+      </g>
+      <g transform="translate(36,318)">
+        <circle cx="12" cy="12" r="10" fill="#10B981"/>
+        <text x="36" y="18" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" fill="#1F2937">能读取Excel并生成报表</text>
+      </g>
+    </g>
+    <g id="skill-panel" transform="translate(585,0)">
+      <rect x="0" y="0" width="535" height="390" rx="12" fill="#F5F7FA" stroke="#E5E7EB"/>
+      <rect x="0" y="0" width="535" height="8" rx="4" fill="#FF6B35"/>
+      <text x="36" y="58" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="26" font-weight="700" fill="#1F2937">必备 Skill</text>
+      <text x="36" y="98" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" fill="#6B7280">打开左侧 Plugins，搜索并安装：</text>
+      <g id="skill-spreadsheet" transform="translate(36,140)">
+        <rect x="0" y="0" width="463" height="86" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+        <use data-icon="chunk-filled/table" x="26" y="24" width="38" height="38" fill="#10A37F"/>
+        <text x="84" y="35" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2937">spreadsheet / xlsx-for-ai</text>
+        <text x="84" y="64" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">用于Excel读取、合并、统计、导出</text>
+      </g>
+      <g id="skill-browser" transform="translate(36,248)">
+        <rect x="0" y="0" width="463" height="86" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+        <use data-icon="chunk-filled/globe" x="26" y="24" width="38" height="38" fill="#6366F1"/>
+        <text x="84" y="35" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2937">browser</text>
+        <text x="84" y="64" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="16" fill="#6B7280">用于网页登录、点击、查询和数据提取</text>
+      </g>
+    </g>
+  </g>
+  <g id="footer">
+    <text x="1220" y="700" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="14" fill="#9CA3AF">12 / 18</text>
+  </g>
+</svg>

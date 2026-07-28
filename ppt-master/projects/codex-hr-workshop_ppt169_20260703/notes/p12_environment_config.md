@@ -1,0 +1,1 @@
+Codex 内置了 Python 环境，不需要我们手动安装。这里真正需要配置的是两个 Skill：spreadsheet 或 xlsx-for-ai，用于 Excel 处理；browser，用于浏览器操作。点击左侧 Plugins，搜索这两个 Skill，点击安装即可。完成后，我们就具备了处理考勤自动化所需的基础能力。
